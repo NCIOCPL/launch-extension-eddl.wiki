@@ -20,7 +20,7 @@
         * Action Type: Clear Variables
         * Name: Adobe Analytics - Clear Variables
         * Settings: None
-      * [EDDL Set Default Page Load Variables](/EDDL-Launch-Actions#eddl-set-default-page-load-variables)
+      * [EDDL Set Default Page Load Variables](EDDL-Launch-Actions#eddl-set-default-page-load-variables)
         * Extension: NCI OCPL Event-driven Data Layer (EDDL)
         * Action Type: EDDL Set Default Page Load Variables
         * Name: EDDL Set Default Page Load Variables
