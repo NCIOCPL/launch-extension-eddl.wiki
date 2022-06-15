@@ -1,4 +1,4 @@
-As part of creating the EDDL Extension we also created some helper Launch Actions that can be added to a rule to setup common props, evars, events that exist on any Page Load or Click event.
+As part of creating the EDDL Extension we also created some helper Launch Actions that can be added to a rule. These actions setup the common props, evars, events that exist on any Page Load or Click event so that you do not have to set them.
 
 ## Actions
 * [EDDL Set Default Page Load Variables](#eddl-set-default-page-load-variables)
