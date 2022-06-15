@@ -62,7 +62,7 @@
         * Action Type: Clear Variables
         * Name: Adobe Analytics - Clear Variables
         * Settings: None
-      * EDDL Set Default Click Variables
+      * [EDDL Set Default Click Variables](EDDL-Launch-Actions#eddl-set-default-click-variables)
         * Extension: NCI OCPL Event-driven Data Layer (EDDL)
         * Action Type: EDDL Set Default Click Variables
         * Name: EDDL Set Default Click Variables
