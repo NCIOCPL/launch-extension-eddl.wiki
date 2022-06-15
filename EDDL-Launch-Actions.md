@@ -5,7 +5,7 @@ As part of creating the EDDL Extension we also created some helper Launch Action
 * [EDDL Set Default Click Variables](#eddl-set-default-click-variables)
 
 ## EDDL Set Default Page Load Variables
-These are the common data values for Page Load events.
+These are the common data values for Page Load events that are set from the EDDL extension (and do not need to be defined in a rule).
 
 ### EDDL Data Points to S Object
 | EDDL variable | s object item |
@@ -30,7 +30,7 @@ These are the common data values for Page Load events.
 * event1
 
 ## EDDL Set Default Click Variables
-These are the common data values for Click events.
+These are the common data values for Click events that are set from the EDDL extension (and do not need to be defined in a rule).
 
 ### EDDL Data Points to S Object
 | EDDL variable | s object item |
